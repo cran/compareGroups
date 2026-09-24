@@ -1,8 +1,8 @@
 Package: compareGroups
 Type: Package
 Title: Descriptive Analysis by Groups
-Version: 4.10.3
-Date: 2026-08-27
+Version: 4.10.4
+Date: 2026-09-24
 Depends: R (>= 3.5.0)
 Imports: survival, tools, HardyWeinberg, rmarkdown, knitr, kableExtra,
         methods, chron, stats, writexl, flextable, officer, PMCMRplus,
@@ -27,9 +27,9 @@ BuildVignettes: true
 VignetteBuilder: knitr
 RoxygenNote: 7.2.0
 NeedsCompilation: no
-Packaged: 2026-08-27 09:17:22 UTC; isubirana
+Packaged: 2026-09-24 10:23:51 UTC; Usuari
 Author: Isaac Subirana [aut, cre] (ORCID:
     <https://orcid.org/0000-0003-1676-0197>),
   Joan Salvador [ctb]
 Repository: CRAN
-Date/Publication: 2026-08-28 10:50:02 UTC
+Date/Publication: 2026-09-24 11:40:09 UTC
